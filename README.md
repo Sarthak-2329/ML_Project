@@ -248,3 +248,9 @@ Each run saves results to the specified output directory. Depending on the scrip
 
 This project is licensed under the MIT License.
 
+## Authors
+
+* Surale Sarthak Dattatray - 202351143
+* Raunak Anand - 202351120
+* Himesh Chavda - 202351022
+* Nookala Sai Reshwanth - 202351093
